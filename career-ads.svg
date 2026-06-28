@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#111827"/><stop offset=".55" stop-color="#0f766e"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+<rect width="1200" height="760" fill="url(#g)"/><rect x="130" y="105" width="940" height="550" rx="58" fill="#020617" opacity=".86" stroke="#fff" stroke-opacity=".3"/>
+<text x="190" y="185" font-family="Arial" font-size="48" font-weight="900" fill="#fff">Vacancy Board</text><text x="192" y="230" font-family="Arial" font-size="25" font-weight="700" fill="#ccfbf1">поиск объявлений, фильтр, избранное, отклик</text>
+<rect x="190" y="295" width="820" height="70" rx="30" fill="#fff" opacity=".14"/><text x="230" y="340" font-family="Arial" font-size="25" font-weight="800" fill="#fff">Поиск: дизайнер, SMM, IT, продажи...</text>
+<rect x="190" y="425" width="250" height="135" rx="28" fill="#fff"/><rect x="475" y="425" width="250" height="135" rx="28" fill="#fff"/><rect x="760" y="425" width="250" height="135" rx="28" fill="#fff"/>
+<rect x="225" y="460" width="160" height="18" rx="9" fill="#0f172a"/><rect x="510" y="460" width="160" height="18" rx="9" fill="#0f172a"/><rect x="795" y="460" width="160" height="18" rx="9" fill="#0f172a"/>
+<rect x="225" y="510" width="115" height="18" rx="9" fill="#14b8a6"/><rect x="510" y="510" width="115" height="18" rx="9" fill="#2563eb"/><rect x="795" y="510" width="115" height="18" rx="9" fill="#14b8a6"/></svg>
